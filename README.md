@@ -30,3 +30,6 @@ Search API:
 
 Cover images:  
 `https://covers.openlibrary.org/b/id/{coverId}-M.jpg`
+
+Chat gpt link
+https://chatgpt.com/share/68c003eb-ed1c-8000-b0b0-e59486fe46e6
